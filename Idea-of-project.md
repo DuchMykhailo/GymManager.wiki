@@ -1,2 +1,2 @@
-![Sport Meneger](www.goyellow.de/getimage/712741/2)
+![Sport Manager](https://www.goyellow.de/getimage/712741/2)
 Welcome to the Gym wiki!
