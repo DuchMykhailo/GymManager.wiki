@@ -1,3 +1,3 @@
-![Sport Manager](https://i.ytimg.com/vi/pcokS7dNx90/maxresdefault.jpg)
+![Sport Manager](https://pp.vk.me/c638322/v638322495/397a/7f7FO0uzMdA.jpg)
 
-Welcome to the idea page "Sport Manager"!
+Welcome to the idea page "GymManager"!
