@@ -1,3 +1,3 @@
-![Sport Manager](https://www.goyellow.de/getimage/712741/2)
+![Sport Manager](https://i.ytimg.com/vi/pcokS7dNx90/maxresdefault.jpg)
 
 Welcome to the idea page "Sport Manager"!
