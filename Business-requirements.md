@@ -2,8 +2,8 @@
 
 ###**_Business requirements_**
 * Securing club cards for clients
-* Control customer information and club services
-* inforormation Management
+* Control customer information
+* Information Management
 * Support multiple types of cards
 * Available interface
 
